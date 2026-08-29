@@ -1,0 +1,99 @@
+{
+  "name": "Sai Jagannath Tripathy",
+  "shortName": "Sai.",
+  "role": "Python Developer | AI/ML & NLP | Full-Stack Developer",
+  "location": "Bhubaneswar, India",
+  "email": "saijagannathtripathy246@gmail.com",
+  "phone": "+91 8847855833",
+  "linkedin": "https://www.linkedin.com/in/sai-jagannath-99aa00195/",
+  "github": "https://github.com/Sai249",
+  "summary": "Computer Science graduate building useful AI-powered and full-stack products. I enjoy turning complex data into clear, practical experiences - from RAG assistants to responsive web applications.",
+  "education": {
+    "degree": "B.Tech in Computer Science Engineering",
+    "school": "Trident Academy of Technology",
+    "period": "2021 - 2025",
+    "score": "CGPA: 7.34"
+  },
+  "experience": [
+    {
+      "role": "Python Developer Intern (AI/ML & NLP)",
+      "company": "Skillotech",
+      "period": "Feb 2026 - Aug 2026",
+      "highlights": [
+        "Built Python applications for analytics, machine learning, Generative AI, and interactive Streamlit experiences.",
+        "Designed NLP workflows for preprocessing, feature extraction, and sentiment analysis.",
+        "Implemented an LLM-powered RAG assistant with embeddings, vector search, and semantic retrieval."
+      ]
+    },
+    {
+      "role": "Backend Developer Intern",
+      "company": "OneWholesale ERP",
+      "period": "Jan 2025 - Jun 2025",
+      "highlights": [
+        "Designed and tested scalable REST APIs for ERP modules.",
+        "Optimized SQL queries and stored procedures, improving database performance by 25-30%.",
+        "Implemented secure authentication, RBAC, and clear API documentation in an Agile team."
+      ]
+    },
+    {
+      "role": "IoT & Data Analytics Intern",
+      "company": "NIT Rourkela",
+      "period": "Jun 2024 - Jul 2024",
+      "highlights": [
+        "Developed a Python and cloud-based smart irrigation system using real-time sensor data.",
+        "Applied preprocessing and classification techniques for AI-ready datasets.",
+        "Improved irrigation efficiency by 40% through data-driven automation and reporting."
+      ]
+    }
+  ],
+  "skills": [
+    { "group": "AI & data", "items": ["Python", "Pandas", "NumPy", "Scikit-learn", "TensorFlow", "Power BI"] },
+    { "group": "Generative AI", "items": ["RAG pipelines", "LangChain", "Hugging Face", "Embeddings", "Vector databases"] },
+    { "group": "Full stack", "items": ["React", "Next.js", "JavaScript", "FastAPI", "Flask", "REST APIs"] },
+    { "group": "Databases & tools", "items": ["SQL Server", "PostgreSQL", "MongoDB", "AWS", "Docker", "Git/GitHub"] }
+  ],
+  "projects": [
+    {
+      "title": "Stock Price Prediction System",
+      "date": "May 2026",
+      "category": "Machine learning",
+      "accent": "lime",
+      "stack": ["Python", "Scikit-learn", "TensorFlow", "Streamlit"],
+      "description": "An end-to-end forecasting application that combines regression and LSTM models with an interactive, explainable dashboard.",
+      "details": [
+        "Engineered a time-series ML pipeline with feature engineering, scaling, and robust evaluation.",
+        "Built a Streamlit dashboard for real-time predictions and model explainability.",
+        "Evaluated forecasting performance using RMSE, MAE, and R² score."
+      ],
+      "link": "https://github.com/Sai249/Stock-Price-Prediction.git"
+    },
+    {
+      "title": "Telecom Customer Churn Prediction",
+      "date": "Aug 2026",
+      "category": "Predictive analytics",
+      "accent": "violet",
+      "stack": ["Python", "Logistic Regression", "GridSearchCV", "Joblib"],
+      "description": "A production-focused churn prediction pipeline built to surface retention opportunities from customer data.",
+      "details": [
+        "Applied EDA, categorical encoding, scaling, and class-imbalance handling.",
+        "Improved recall and ROC-AUC with GridSearchCV and cross-validation.",
+        "Saved a reusable preprocessing and prediction pipeline with joblib."
+      ],
+      "link": "https://github.com/Sai249/telecom-churn-prediction"
+    },
+    {
+      "title": "SunKart Solar Store",
+      "date": "Jun 2026",
+      "category": "Web experience",
+      "accent": "orange",
+      "stack": ["HTML", "CSS", "JavaScript", "Responsive Design"],
+      "description": "A responsive solar-energy web application designed to make clean-energy products and quotes easier to explore.",
+      "details": [
+        "Created responsive product, solution, and quote-request journeys.",
+        "Integrated WhatsApp support and package exploration to increase engagement.",
+        "Prioritized accessible, mobile-first UI and clear sustainability storytelling."
+      ],
+      "link": "https://github.com/Sai249/solar-store.git"
+    }
+  ]
+}
